@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "goldedge",
+  "version": "1.0.0+26.3",
+  "name": "GoldEdge",
+  "description": "Payment tracker for DonutSMP with a dashboard, HUD and loss limits.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.goldedge.GoldEdge"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
